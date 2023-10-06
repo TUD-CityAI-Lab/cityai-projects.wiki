@@ -1,5 +1,5 @@
 This repository hosts the CityAI Lab Projects Website.
-To view the website please visit [cityai-lab.nl](http://cityai-lab.nl/).
+To view the website please visit [cityai-lab.nl](https://cityai-lab.nl/).
 
 # Introduction
 The website is based on Jekyll, which transforms simple markdown and HTML pages into stylised HTML.

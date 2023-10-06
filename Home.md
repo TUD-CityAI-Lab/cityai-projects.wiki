@@ -1,4 +1,3 @@
-# CityAI Lab Projects Website
 This repository hosts the CityAI Lab Projects Website.
 To view the website please visit [cityai-lab.nl](http://cityai-lab.nl/).
 

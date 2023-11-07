@@ -11,11 +11,11 @@ Changes can be made locally after pulling the repository or directly in the brow
 ## Making changes locally on your own PC
 When you work on the website locally, you can preview changes without immediately updating the website for everyone.
 
-If you work on the website for the first time, you need to [install Ruby](https://www.ruby-lang.org/en/documentation/installation/) and the Ruby package [Jekyll](https://jekyllrb.com/) (`gem install bundler jekyll`). Clone the repository: `git clone git@github.com:TUD-CityAI-Lab/cityai-projects.git`.
+If you work on the website for the first time, you need to [install Ruby](https://www.ruby-lang.org/en/documentation/installation/) and the Ruby package [Jekyll](https://jekyllrb.com/) (`gem install bundler jekyll`). Clone the repository: `git clone git@github.com:TUD-CityAI-Lab/cityai-projects.git`. You may have to run `bundle install` to install dependencies.
 
 Everytime before you work on the website changes you should pull changes made by others: `git pull`
 
-Then, start jekyll to be able to see your local version of the website in your browser: `jekyll serve`
+Then, start jekyll to be able to see your local version of the website in your browser: `bundle exec jekyll serve`
 Jekyll should output the server address (usually http://127.0.0.1:4000) for the local website.
 
 Jekyll automatically recompiles when you save changes. Refresh the local website in your browser to see the changes.

@@ -80,7 +80,32 @@ Links to external websites do not need to be defined with a relative_url:
 ```
 
 # List of publications
-The [list of publications](https://www.cityai-lab.nl/publications) is automatically updated every Monday.
-The list is based on a Scopus search query, which can be found under _automation/update_publications.py. The script is executed via GitHub Actions. Scopus does not return the authors for the papers as GitHub Actions is not part of the University Network (and therefore not covered by the Scopus subscription). The authors for each paper are queried separatly from crossref by its doi. Papers which cannot be found on crossref will be ignored.
+The [list of publications](https://www.cityai-lab.nl/publications) can be updated through a scopus export combined with a call of `python _automation/update_publications.py /path-to-scopus-export.csv`.
+The authors for each paper are queried separatly from crossref by its doi. Papers which cannot be found on crossref will be ignored.
 
-An update of the list can also be triggered [manually with GitHub Actions](https://github.com/TUD-CityAI-Lab/cityai-projects/actions/workflows/publications.yml).
+The search query for Scopus can be:
+```
+PUBYEAR > 2019 
+AND (
+  AU-ID("van Cranenburgh, Sander" 55342333800)OR
+  AU-ID("Kroesen, Maarten" 24344046200) OR
+  AU-ID("Calvert, Simeon C." 36695851100) OR
+  AU-ID("Cats, Oded" 35751118200) OR
+  AU-ID("Garrido-Valenzuela, Francisco" 57568162000) OR
+  AU-ID("Spierenburg, Lucas" 58288387600) OR
+  AU-ID("Jiao, Yiru" 57196345277) OR
+  AU-ID("Smeele, Nicholas V.R." 57694437300)
+) 
+AND (
+  FIRSTAUTH("van Cranenburgh") OR
+  FIRSTAUTH("Kroesen") OR
+  FIRSTAUTH("Calvert") OR
+  FIRSTAUTH("Cats") OR
+  FIRSTAUTH("Garrido-Valenzuela") OR
+  FIRSTAUTH("Spierenburg") OR
+  FIRSTAUTH("Jiao") OR
+  FIRSTAUTH("Smeele") OR
+  FIRSTAUTH("Cassens") OR
+  FIRSTAUTH("Nova")
+)
+```
